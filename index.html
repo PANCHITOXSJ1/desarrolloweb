@@ -4,101 +4,206 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Desarrollo Web - ParkControl S.A.</title>
+    <!-- Bootstrap 5 CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Estilos CSS3 personalizados -->
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-    <header>
-        <h1>ParkControl S.A. - Desarrollo Web</h1>
-        <p>Sistema Inteligente de Gestión de Parqueaderos y Control de Acceso</p>
+    <header class="hero-header text-center p-4">
+        <div class="container">
+            <h1 class="fw-bold mb-2">ParkControl S.A. - Desarrollo Web</h1>
+            <p class="lead mb-0">Sistema Inteligente de Gestión de Parqueaderos y Control de Acceso</p>
+        </div>
     </header>
 
-    <nav>
-        <ul>
-            <li><a href="#inicio">Inicio</a></li>
-            <li><a href="#quienes-somos">Quiénes Somos</a></li>
-            <li><a href="#servicios">Servicios</a></li>
-            <li><a href="#contacto">Contacto</a></li>
-        </ul>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top shadow-sm">
+        <div class="container">
+            <a class="navbar-brand fw-semibold" href="#inicio">ParkControl S.A.</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal" aria-controls="menuPrincipal" aria-expanded="false" aria-label="Alternar navegación">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="menuPrincipal">
+                <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+                    <li class="nav-item"><a class="nav-link active" href="#inicio">Inicio</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#quienes-somos">Quiénes Somos</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#servicios">Servicios</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contacto">Contacto</a></li>
+                </ul>
+            </div>
+        </div>
     </nav>
 
-    <main>
-        <section id="inicio">
-            <h2>Inicio</h2>
-            <article>
-                <h3>Bienvenido a la plataforma web de ParkControl S.A.</h3>
-                <p>
-                    Presentamos la evolución de nuestro proyecto de Desarrollo de Aplicaciones Web. 
-                    Esta plataforma está diseñada para optimizar la administración de estacionamientos 
-                    mediante un control ágil de espacios disponibles, registro vehicular y cálculo automatizado 
-                    de tarifas en tiempo real.
-                </p>
-            </article>
-        </section>
+    <main class="container my-4">
+        <div class="row g-4">
+            <!-- Contenido Principal -->
+            <div class="col-lg-9">
 
-        <section id="quienes-somos">
-            <h2>Quiénes Somos</h2>
-            <article>
-                <p>
-                    ParkControl S.A. es un proyecto tecnológico orientado a resolver los problemas de 
-                    organización, congestión y facturación manual en estacionamientos urbanos y privados. 
-                    Nacimos con la misión de ofrecer una herramienta web intuitiva, confiable y accesible 
-                    que permita a los administradores conocer al instante qué espacios están ocupados o 
-                    disponibles, reduciendo los tiempos de espera para los conductores y minimizando los 
-                    errores humanos en el cobro por tiempo de estadía. Nuestro equipo combina conocimientos 
-                    en desarrollo de aplicaciones web, estructuras de datos y diseño de interfaces funcionales 
-                    para brindar una solución moderna. A través de esta iniciativa buscamos impulsar la 
-                    digitalización de los servicios locales, mejorando tanto la seguridad de los vehículos 
-                    registrados como la experiencia diaria de cada usuario que confía en nuestras instalaciones.
-                </p>
-                <img src="https://images.unsplash.com/photo-1506521781263-d8422e82f27a?auto=format&fit=crop&w=800&q=80" alt="Instalaciones modernas de parqueadero organizadas" width="600">
-            </article>
-        </section>
+                <!-- INICIO -->
+                <section id="inicio" class="p-4 mb-4 bg-white rounded-3 shadow-sm text-center">
+                    <article>
+                        <h2 class="text-primary fw-bold mb-3">Inicio</h2>
+                        <h3 class="h5 text-secondary mb-3">Bienvenido a la plataforma web de ParkControl S.A.</h3>
+                        <p class="lead fs-6 px-md-4">
+                            Presentamos la evolución de nuestro proyecto de Desarrollo de Aplicaciones Web. 
+                            Esta plataforma está diseñada para optimizar la administración de estacionamientos 
+                            mediante un control ágil de espacios disponibles, registro vehicular y cálculo automatizado 
+                            de tarifas en tiempo real.
+                        </p>
+                        <div class="mt-3">
+                            <a href="#servicios" class="btn btn-primary m-2 px-4">Ver Servicios</a>
+                            <a href="#contacto" class="btn btn-outline-dark m-2 px-4">Contáctanos</a>
+                        </div>
+                    </article>
+                </section>
 
-        <section id="servicios">
-            <h2>Servicios y Funcionalidades</h2>
-            <article>
-                <ul>
-                    <li>Asignación automática de plazas en matriz de estacionamiento (64 espacios).</li>
-                    <li>Registro digital de ingreso y salida de vehículos mediante placa.</li>
-                    <li>Cálculo automatizado y transparente de tarifas escalonadas por hora y minuto.</li>
-                    <li>Panel de control en tiempo real para administradores del parqueadero.</li>
-                    <li>Generación de reportes diarios de ocupación e ingresos.</li>
-                </ul>
-            </article>
+                <!-- QUIÉNES SOMOS -->
+                <section id="quienes-somos" class="p-4 mb-4 bg-white rounded-3 shadow-sm">
+                    <h2 class="text-primary fw-bold text-center mb-4">Quiénes Somos</h2>
+                    <article class="row align-items-center g-4">
+                        <div class="col-md-6">
+                            <p class="text-justify mb-0">
+                                ParkControl S.A. es un proyecto tecnológico orientado a resolver los problemas de 
+                                organización, congestión y facturación manual en estacionamientos urbanos y privados. 
+                                Nacimos con la misión de ofrecer una herramienta web intuitiva, confiable y accesible 
+                                que permita a los administradores conocer al instante qué espacios están ocupados o 
+                                disponibles, reduciendo los tiempos de espera para los conductores y minimizando los 
+                                errores humanos en el cobro por tiempo de estadía. Nuestro equipo combina conocimientos 
+                                en desarrollo de aplicaciones web, estructuras de datos y diseño de interfaces funcionales 
+                                para brindar una solución moderna. A través de esta iniciativa buscamos impulsar la 
+                                digitalización de los servicios locales, mejorando tanto la seguridad de los vehículos 
+                                registrados como la experiencia diaria de cada usuario que confía en nuestras instalaciones.
+                            </p>
+                        </div>
+                        <div class="col-md-6 text-center">
+                            <img src="https://images.unsplash.com/photo-1506521781263-d8422e82f27a?auto=format&fit=crop&w=800&q=80" alt="Instalaciones modernas de parqueadero organizadas" class="img-fluid imagen-proyecto">
+                        </div>
+                    </article>
+                </section>
 
-            <article>
-                <h3>Video relacionado con la gestión inteligente de parqueaderos</h3>
-                <iframe width="560" height="315" src="https://www.youtube.com/embed/dQw4w9WgXcQ" title="Presentación ParkControl S.A." frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-            </article>
-        </section>
+                <!-- SERVICIOS -->
+                <section id="servicios" class="p-4 mb-4 bg-white rounded-3 shadow-sm">
+                    <h2 class="text-primary fw-bold text-center mb-4">Servicios y Funcionalidades</h2>
+                    <div class="row g-3 mb-4">
+                        <div class="col-md-6 col-lg-4">
+                            <article class="card servicio-card h-100 p-3">
+                                <div class="card-body">
+                                    <h3 class="h5 card-title fw-bold">Matriz de 64 Plazas</h3>
+                                    <p class="card-text">Asignación automática de espacios de estacionamiento con disponibilidad en tiempo real.</p>
+                                </div>
+                            </article>
+                        </div>
+                        <div class="col-md-6 col-lg-4">
+                            <article class="card servicio-card h-100 p-3">
+                                <div class="card-body">
+                                    <h3 class="h5 card-title fw-bold">Registro por Placa</h3>
+                                    <p class="card-text">Control digital rápido y seguro de ingreso y salida de cada vehículo registrado.</p>
+                                </div>
+                            </article>
+                        </div>
+                        <div class="col-md-6 col-lg-4">
+                            <article class="card servicio-card h-100 p-3">
+                                <div class="card-body">
+                                    <h3 class="h5 card-title fw-bold">Cobro Automatizado</h3>
+                                    <p class="card-text">Cálculo transparente de tarifas escalonadas por hora y minuto de estadía.</p>
+                                </div>
+                            </article>
+                        </div>
+                        <div class="col-md-6">
+                            <article class="card servicio-card h-100 p-3">
+                                <div class="card-body">
+                                    <h3 class="h5 card-title fw-bold">Panel Administrativo</h3>
+                                    <p class="card-text">Interfaz web centralizada para supervisar ocupación e incidencias en vivo.</p>
+                                </div>
+                            </article>
+                        </div>
+                        <div class="col-md-6">
+                            <article class="card servicio-card h-100 p-3">
+                                <div class="card-body">
+                                    <h3 class="h5 card-title fw-bold">Reportes Diarios</h3>
+                                    <p class="card-text">Generación de resúmenes de ocupación, tiempos promedio e ingresos diarios.</p>
+                                </div>
+                            </article>
+                        </div>
+                    </div>
 
-        <section id="contacto">
-            <h2>Contacto</h2>
-            <article>
-                <p><strong>Correo electrónico:</strong> <a href="mailto:contacto@parkcontrol.ec">contacto@parkcontrol.ec</a></p>
-                <p><strong>Teléfono:</strong> <a href="tel:+593991234567">+593 99 123 4567</a></p>
-                <p><strong>Dirección:</strong> Quito, Ecuador - Sector Tumbaco</p>
-                <p>
-                    <strong>Redes Sociales:</strong>
-                    <a href="https://www.facebook.com" target="_blank">Facebook</a> |
-                    <a href="https://www.instagram.com" target="_blank">Instagram</a> |
-                    <a href="https://www.linkedin.com" target="_blank">LinkedIn</a>
-                </p>
-            </article>
-        </section>
+                    <article class="text-center mt-4">
+                        <h3 class="h5 fw-bold mb-3">Video relacionado con la gestión inteligente de parqueaderos</h3>
+                        <div class="ratio ratio-16x9 rounded overflow-hidden shadow-sm">
+                            <iframe src="https://www.youtube.com/embed/dQw4w9WgXcQ" title="Presentación ParkControl S.A." allowfullscreen></iframe>
+                        </div>
+                    </article>
+                </section>
+
+                <!-- CONTACTO -->
+                <section id="contacto" class="p-4 mb-4 bg-white rounded-3 shadow-sm">
+                    <h2 class="text-primary fw-bold text-center mb-4">Contacto</h2>
+                    <div class="row g-4">
+                        <div class="col-md-5">
+                            <article class="p-3 bg-light rounded-3 h-100">
+                                <h3 class="h5 fw-bold mb-3">Información de Contacto</h3>
+                                <p class="mb-2"><strong>Dirección:</strong> Quito, Ecuador - Sector Tumbaco</p>
+                                <p class="mb-3"><strong>Teléfono:</strong> +593 99 123 4567</p>
+                                <div class="d-grid gap-2">
+                                    <a href="mailto:contacto@parkcontrol.ec" class="btn btn-primary btn-sm">Enviar Correo</a>
+                                    <a href="tel:+593991234567" class="btn btn-success btn-sm">Llamar Ahora</a>
+                                    <a href="https://www.facebook.com" target="_blank" class="btn btn-outline-primary btn-sm">Facebook</a>
+                                    <a href="https://www.instagram.com" target="_blank" class="btn btn-outline-danger btn-sm">Instagram</a>
+                                    <a href="https://www.linkedin.com" target="_blank" class="btn btn-outline-dark btn-sm">LinkedIn</a>
+                                </div>
+                            </article>
+                        </div>
+                        <div class="col-md-7">
+                            <article>
+                                <h3 class="h5 fw-bold mb-3">Escríbenos un mensaje</h3>
+                                <form>
+                                    <div class="mb-3">
+                                        <label for="nombre" class="form-label">Nombre completo</label>
+                                        <input type="text" class="form-control" id="nombre" placeholder="Ej. María Gómez" required>
+                                    </div>
+                                    <div class="mb-3">
+                                        <label for="correo" class="form-label">Correo electrónico</label>
+                                        <input type="email" class="form-control" id="correo" placeholder="nombre@ejemplo.com" required>
+                                    </div>
+                                    <div class="mb-3">
+                                        <label for="asunto" class="form-label">Asunto</label>
+                                        <input type="text" class="form-control" id="asunto" placeholder="Consulta sobre planes mensuales" required>
+                                    </div>
+                                    <div class="mb-3">
+                                        <label for="mensaje" class="form-label">Mensaje</label>
+                                        <textarea class="form-control" id="mensaje" rows="3" placeholder="Escribe tu mensaje aquí..." required></textarea>
+                                    </div>
+                                    <button type="submit" class="btn btn-primary w-100">Enviar Mensaje</button>
+                                </form>
+                            </article>
+                        </div>
+                    </div>
+                </section>
+
+            </div>
+
+            <!-- Barra Lateral (ASIDE) -->
+            <aside class="col-lg-3">
+                <div class="aside-box p-3 mb-3">
+                    <h3 class="h5 fw-bold text-dark">Información Complementaria</h3>
+                    <hr>
+                    <p class="small"><strong>Horario de atención:</strong><br>Lunes a Domingo, de 06:00 a 22:00.</p>
+                    <p class="small"><strong>Promoción del mes:</strong><br>20% de descuento en planes mensuales para clientes frecuentes y estudiantes.</p>
+                    <p class="small mb-0"><strong>Seguridad:</strong><br>Monitoreo continuo y registro digital en cada ingreso.</p>
+                </div>
+            </aside>
+        </div>
     </main>
 
-    <aside>
-        <h3>Información Complementaria</h3>
-        <p><strong>Horario de atención:</strong> Lunes a Domingo, de 06:00 a 22:00.</p>
-        <p><strong>Promoción del mes:</strong> 20% de descuento en planes mensuales para clientes frecuentes y estudiantes.</p>
-        <p><strong>Seguridad:</strong> Monitoreo continuo y registro digital en cada ingreso.</p>
-    </aside>
-
-    <footer>
-        <p>Desarrollado por: Francisco Xavier Suarez Jaramillo</p>
-        <p>Asignatura: Desarrollo de Aplicaciones Web | Año: 2026</p>
+    <footer class="text-center p-4 mt-4">
+        <div class="container">
+            <p class="mb-1 fw-semibold">Desarrollado por: Francisco Xavier Suarez Jaramillo</p>
+            <p class="mb-0 small">Asignatura: Desarrollo de Aplicaciones Web | Año: 2026</p>
+        </div>
     </footer>
 
+    <!-- Bootstrap 5 JS Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 </body>
 </html>
